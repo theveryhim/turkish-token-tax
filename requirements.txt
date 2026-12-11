@@ -1,0 +1,9 @@
+tiktoken
+transformers
+sentencepiece
+protobuf
+pandas
+pyarrow
+numpy
+matplotlib
+jupyter
